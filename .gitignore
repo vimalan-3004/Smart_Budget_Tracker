@@ -1,20 +1,40 @@
-# Database files
+# Database
 budget.db
 
 # Python cache
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# PyInstaller
+*.spec
 
 # Virtual environments
-.venv/
 venv/
 env/
+.venv/
+.env/
 
-# IDE files
+# IDE / editor files
 .vscode/
 .idea/
+*.sublime-project
+*.sublime-workspace
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
+
+# Exported reports (optional — remove these lines if you want to track exports)
+*.csv
+*.xlsx
+*.pdf
